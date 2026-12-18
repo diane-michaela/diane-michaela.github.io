@@ -372,6 +372,11 @@ footer p { color: var(--muted); max-width: 560px; }
           <figcaption><b>Human in the loop isn't clicking "approve".</b><span>Sourcing Summit Amsterdam</span></figcaption>
         </figure>
         <figure class="short" data-type="podcast">
+          <video src="media/shorts/brainfood-overengineer.mp4" poster="media/shorts/brainfood-overengineer.jpg" muted loop playsinline preload="none"></video>
+          <span class="sound" aria-hidden="true">🔇</span>
+          <figcaption><b>AI loves to over-engineer.</b><span>Hung Lee · Brainfood Live #422</span></figcaption>
+        </figure>
+        <figure class="short" data-type="podcast">
           <video src="media/shorts/tamtam-configuration.mp4" poster="media/shorts/tamtam-configuration.jpg" muted loop playsinline preload="none"></video>
           <span class="sound" aria-hidden="true">🔇</span>
           <figcaption><b>Un nouvel outil pour ton ATS ? Souvent, c'est juste de la configuration.</b><span>Tam Tam #81 · podcast (FR)</span></figcaption>
@@ -410,6 +415,16 @@ footer p { color: var(--muted); max-width: 560px; }
       </article>
 
       <article class="card" data-type="podcast">
+        <span class="tag podcast">Podcast · Brainfood Live · Dec 2026</span>
+        <h3>Brainfood Live #422: Talent Ops &amp; Workflow Automation</h3>
+        <p>Reviewing the year in recruitment 2026 with Hung Lee and a panel of Talent Ops practitioners.</p>
+        <div style="display:flex;gap:18px;flex-wrap:wrap;margin-top:auto">
+          <a class="go" href="#watch" data-play="brainfood">Watch</a>
+          <a class="go" href="https://www.youtube.com/watch?v=H_VzQCoiVlQ" target="_blank" rel="noopener">On YouTube</a>
+        </div>
+      </article>
+
+      <article class="card" data-type="podcast">
         <span class="tag podcast">Podcast · FR</span>
         <h3>Tam Tam #81 : ATS à 100 % ?</h3>
         <p>What it really takes to use an ATS at 100%: process design, adoption and data you can trust.</p>
@@ -429,14 +444,6 @@ footer p { color: var(--muted); max-width: 560px; }
         </div>
       </article>
 
-      <article class="card" data-type="talk">
-        <span class="soon">Upcoming</span>
-        <span class="tag talk">Panel</span>
-        <h3>Brainfood Live: Talent Ops &amp; Workflow Automation</h3>
-        <p>Year in Recruitment 2026, hosted by Hung Lee.</p>
-        <div class="when">11 December 2026</div>
-        <a class="go" href="https://www.linkedin.com/events/7518957019588870144/" target="_blank" rel="noopener">Register on LinkedIn</a>
-      </article>
 
       <article class="card" data-type="writing">
         <span class="tag writing">Article series · 3 parts</span>
@@ -698,6 +705,9 @@ function track(path, title) {
     { id: 'make', type: 'webinar', title: 'Hiring: from intake meeting recording to structured data', where: 'Make Community Live Session · Oct 2026 · 53 min',
       desc: 'A live build of the backbone of an AI hiring pipeline: the intake recording becomes structured data, a role recap and a sourcing brief.',
       src: 'media/make-intake-webinar.mp4', poster: 'media/make-poster.jpg' },
+    { id: 'brainfood', type: 'podcast', title: 'Talent Ops & Workflow Automation: Review of the Year 2026', where: 'Brainfood Live On Air #422 · Hung Lee · Dec 2026 · 68 min',
+      desc: 'A panel on Talent Ops and workflow automation in 2026, with Hung Lee, Jeremy Lyons, Casey Firey, Will Ducey and Jamie Lyons.',
+      yt: 'H_VzQCoiVlQ', poster: 'media/brainfood-poster.jpg' },
     { id: 'tamtam', type: 'podcast', title: 'Utilisez-vous vraiment votre ATS à 100 % ?', where: 'Tam Tam #81 · Good Morning Blendy · podcast (FR) · 43 min',
       desc: 'A conversation in French about ATS adoption, process and data. Shared with permission from Good Morning Blendy.',
       src: 'media/tamtam-81.mp4', poster: 'media/tamtam-poster.jpg' },
@@ -1047,7 +1057,8 @@ function track(path, title) {
   var DEEP = { sosu: ['talk', 'sosu'], talk: ['talk', 'sosu'], talks: ['talk', 'sosu'],
                'reverse-sourcing': ['webinar', 'webinar'], make: ['webinar', 'make'],
                webinar: ['webinar', 'webinar'], webinars: ['webinar', 'webinar'],
-               tamtam: ['podcast', 'tamtam'], podcast: ['podcast', 'tamtam'], podcasts: ['podcast', 'tamtam'],
+               tamtam: ['podcast', 'tamtam'], brainfood: ['podcast', 'brainfood'],
+               podcast: ['podcast', 'brainfood'], podcasts: ['podcast', 'brainfood'],
                writing: ['writing', null] };
   /* the address bar follows the filter: /#webinars, /#podcast, /#talks, /#writing */
   var HASH_OF = { webinar: 'webinars', podcast: 'podcast', talk: 'talks', writing: 'writing' };
